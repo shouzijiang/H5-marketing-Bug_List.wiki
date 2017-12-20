@@ -1,15 +1,15 @@
 ### 如何动态改变微信title
-**关键词：微信**  \n
+**关键词：微信** 
 
 `
-		var $body = $('body');
-    document.title = '五班老同学（35）';
-    var $iframe = $("<iframe style='display:none;' src='/favicon.ico'></iframe>");
-    $iframe.on('load',function() {
-        setTimeout(function() {
-            $iframe.off('load').remove();
-        }, 0);
-    }).appendTo($body);
+var $body = $('body');
+document.title = '五班老同学（35）';
+var $iframe = $("<iframe style='display:none;' src='/favicon.ico'></iframe>");
+$iframe.on('load',function() {
+    setTimeout(function() {
+        $iframe.off('load').remove();
+    }, 0);
+}).appendTo($body);
 `
 
 <h3>判断是否是微信环境</h3>
