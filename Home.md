@@ -1,6 +1,6 @@
 ### 如何动态改变微信title
 **关键词：微信**
-`dasdas`
+
 `
 		var $body = $('body');
     document.title = '五班老同学（35）';
