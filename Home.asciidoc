@@ -1,5 +1,4 @@
 ### 如何动态改变微信title
-**关键词：微信** 
 
     var $body = $('body');
     document.title = '五班老同学（35）';
@@ -11,7 +10,6 @@
     }).appendTo($body);
 
 ### 判断是否是微信环境
-**关键词：微信**
 
     function isWeChat(){
         this.ua = navigator.userAgent.toLowerCase();
