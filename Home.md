@@ -1,6 +1,6 @@
 ### 如何动态改变微信title
 **关键词：微信**
-`
+``
 		var $body = $('body');
     document.title = '五班老同学（35）';
     var $iframe = $("<iframe style='display:none;' src='/favicon.ico'></iframe>");
